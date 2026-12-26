@@ -18,7 +18,7 @@
 <!-- Intro Section with Right-Aligned Visual -->
 <img align="right" width="230" src="./assets/intro-visual.svg" alt="AI Earth Visual" />
 
-### Namaste 🙏
+### Heyyyyy
 
 I'm **[Rishi Raman Saxena](https://ramanrishi076.github.io/portfolio-website/)**, an **enthusiastic Full Stack & AI Engineer** hailing from Jaipur, India 🇮🇳.
 
