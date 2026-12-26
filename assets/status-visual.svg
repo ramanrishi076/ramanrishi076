@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="320" height="300">
+  <defs>
+    <linearGradient id="earthUnder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6b4f35" />
+      <stop offset="100%" stop-color="#3d2b1f" />
+    </linearGradient>
+    <linearGradient id="grassTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+    <radialGradient id="screenGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Subtle floating island animation wrapper -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="4.5s" repeatCount="indefinite" />
+
+    <!-- Floating rock underside -->
+    <polygon points="52,188 160,244 268,188 228,256 160,282 92,256" fill="url(#earthUnder)" />
+    <polygon points="160,244 268,188 228,256 160,282" fill="#4b3624" />
+    <!-- Small floating pebble below -->
+    <polygon points="84,264 98,258 106,268 92,276" fill="#5c4028" opacity="0.85" />
+    <polygon points="224,266 238,260 242,272 228,278" fill="#4b3624" opacity="0.8" />
+
+    <!-- Isometric grassy top surface -->
+    <polygon points="160,132 272,188 160,244 48,188" fill="url(#grassTop)" />
+    <!-- Grass rim thickness -->
+    <polygon points="48,188 160,244 160,254 48,198" fill="#16a34a" />
+    <polygon points="160,244 272,188 272,198 160,254" fill="#15803d" />
+
+    <!-- Small stepping stones -->
+    <ellipse cx="148" cy="206" rx="10" ry="5" fill="#94a3b8" opacity="0.7" />
+    <ellipse cx="170" cy="216" rx="8" ry="4" fill="#94a3b8" opacity="0.65" />
+
+    <!-- Cozy stylized tree on the left -->
+    <rect x="104" y="132" width="12" height="44" rx="3" fill="#784b2a" />
+    <circle cx="110" cy="114" r="30" fill="#16a34a" />
+    <circle cx="92" cy="126" r="22" fill="#22c55e" />
+    <circle cx="128" cy="126" r="22" fill="#15803d" />
+    <circle cx="110" cy="98" r="22" fill="#4ade80" />
+
+    <!-- Hanging lantern on branch -->
+    <circle cx="132" cy="148" r="22" fill="url(#lanternGlow)" />
+    <line x1="126" y1="134" x2="132" y2="144" stroke="#a16207" stroke-width="2" />
+    <rect x="128" y="144" width="8" height="10" rx="2" fill="#fde047" />
+
+    <!-- Developer desk + laptop on the right -->
+    <polygon points="172,172 222,148 242,158 192,182" fill="#a16207" />
+    <line x1="176" y1="174" x2="176" y2="196" stroke="#78350f" stroke-width="3" />
+    <line x1="192" y1="182" x2="192" y2="204" stroke="#78350f" stroke-width="3" />
+    <line x1="238" y1="158" x2="238" y2="180" stroke="#78350f" stroke-width="3" />
+
+    <!-- Laptop glow & base -->
+    <circle cx="206" cy="152" r="28" fill="url(#screenGlow)" />
+    <polygon points="196,162 216,152 226,157 206,167" fill="#334155" />
+    <polygon points="196,162 216,152 214,136 194,146" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+    <!-- Code lines on tiny laptop -->
+    <line x1="198" y1="147" x2="208" y2="142" stroke="#56d364" stroke-width="1.5" />
+    <line x1="199" y1="152" x2="211" y2="146" stroke="#38bdf8" stroke-width="1.5" />
+
+    <!-- Drifting fireflies -->
+    <circle cx="72" cy="108" r="2.5" fill="#fde047">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="250" cy="118" r="2.2" fill="#7dd3fc">
+      <animate attributeName="opacity" values="1;0.2;1" dur="3.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="164" cy="78" r="2.5" fill="#56d364">
+      <animate attributeName="opacity" values="0.3;0.95;0.3" dur="3.1s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>
